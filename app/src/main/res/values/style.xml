@@ -1,0 +1,35 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Theme sáng -->
+    <style name="AppTheme.Bright" parent="Theme.AppCompat.Light.DarkActionBar">
+
+    </style>
+    <style name="CustomDialogTheme" parent="Theme.Material3.DayNight.Dialog.Alert">
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSurface">@color/md_theme_inversePrimary_mediumContrast</item>
+        <item name="colorOnSurface">@color/md_theme_onSurface</item>
+        <item name="android:windowBackground">@color/md_theme_surfaceContainer</item>
+        <item name="android:textColorPrimary">@color/md_theme_onSurface</item>
+        <item name="android:textColorSecondary">@color/md_theme_onSurfaceVariant</item>
+        <item name="android:windowMinWidthMajor">90%</item>
+        <item name="android:windowMinWidthMinor">90%</item>
+        <item name="android:buttonStyle">@style/CustomButtonStyle</item> <!-- Nếu có custom button -->
+    </style>
+
+    <style name="CustomButtonStyle" parent="Widget.MaterialComponents.Button">
+        <!-- Nền nút -->
+        <item name="android:backgroundTint">@color/md_theme_primaryContainer_mediumContrast</item>
+        <!-- Màu chữ -->
+        <item name="android:textColor">#FFFFFF</item>
+        <!-- Bo góc -->
+        <item name="android:padding">8dp</item>
+        <item name="android:dialogCornerRadius" tools:targetApi="p">16dp</item>
+    </style>
+
+    <!-- Theme tối -->
+    <style name="AppTheme.Night" parent="Theme.AppCompat.DayNight.DarkActionBar">
+        <!-- Tùy chỉnh màu sắc ở đây -->
+    </style>
+
+
+</resources>

@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Yoga Center</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_teacher_adapter">TeacherAdapter</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+        <string name="welcome_title">Welcome to Yoga Admin</string>
+        <string name="manage_classes">Manage Class</string>
+        <string name="manage_courses">Manage Course</string>
+        <string name="manage_teachers">Manage Teacher</string>
+        <string name="manage_customers">Manage Customer</string>
+
+
+
+
+    <string-array name="days_of_week">
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+
+
+    <string-array name="languages">
+        <item>English</item>
+        <item>Tiếng Việt</item>
+    </string-array>
+
+    <string-array name="language_codes">
+        <item>en</item>   <!-- Mã ngôn ngữ cho tiếng Anh -->
+        <item>vi</item>   <!-- Mã ngôn ngữ cho tiếng Việt -->
+    </string-array>
+
+
+</resources>
